@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Operator Logika Modern</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>🔐 Operator Logika</h2>
+
+  <div class="inputs">
+    <div>
+      <label>Input A</label>
+      <select id="A">
+        <option value="1">TRUE</option>
+        <option value="0">FALSE</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Input B</label>
+      <select id="B">
+        <option value="1">TRUE</option>
+        <option value="0">FALSE</option>
+      </select>
+    </div>
+  </div>
+
+  <button onclick="proses()">Hitung</button>
+
+  <div class="hasil">
+    <div>AND <span id="and"></span></div>
+    <div>OR <span id="or"></span></div>
+    <div>XOR <span id="xor"></span></div>
+    <div>NOT A <span id="notA"></span></div>
+    <div>NOT B <span id="notB"></span></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
